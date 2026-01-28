@@ -1,0 +1,16 @@
+streamlit
+streamlit-autorefresh
+
+pandas
+numpy
+
+yfinance
+feedparser
+
+scikit-learn
+
+plotly
+matplotlib
+
+pytz
+openpyxl
